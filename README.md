@@ -26,4 +26,3 @@
 - Day-24-TypeScript
 - Day-25-Angular-CLI
 
-Day 23 is not numbered in the lab sheet; the React mini-project is placed there. Add your own screenshots to each day before submitting.
