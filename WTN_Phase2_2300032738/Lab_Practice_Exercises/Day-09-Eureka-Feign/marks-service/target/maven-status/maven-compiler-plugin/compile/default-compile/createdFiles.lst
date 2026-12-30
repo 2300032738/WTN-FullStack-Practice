@@ -1,0 +1,5 @@
+com\wtn\markssvc\MarksController.class
+com\wtn\markssvc\MarksService.class
+com\wtn\markssvc\MarksRepository.class
+com\wtn\markssvc\MarksApplication.class
+com\wtn\markssvc\Marks.class

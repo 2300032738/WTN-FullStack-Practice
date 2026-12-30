@@ -1,0 +1,15 @@
+com\wtn\student\Course.class
+com\wtn\student\GlobalExceptionHandler.class
+com\wtn\student\Address.class
+com\wtn\student\CourseRepository.class
+com\wtn\student\DuplicateStudentException.class
+com\wtn\student\StudentService.class
+com\wtn\student\Department.class
+com\wtn\student\Student.class
+com\wtn\student\StudentNotFoundException.class
+com\wtn\student\StudentController.class
+com\wtn\student\StudentRepository.class
+com\wtn\student\DataSeeder.class
+com\wtn\student\StudentApplication.class
+com\wtn\student\DepartmentRepository.class
+com\wtn\student\InvalidMarksException.class

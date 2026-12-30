@@ -1,0 +1,5 @@
+com\wtn\coursesvc\CourseController.class
+com\wtn\coursesvc\Course.class
+com\wtn\coursesvc\CourseRepository.class
+com\wtn\coursesvc\CourseApplication.class
+com\wtn\coursesvc\CourseService.class

@@ -1,0 +1,13 @@
+com\wtn\mono\student\StudentService.class
+com\wtn\mono\MonolithApplication.class
+com\wtn\mono\department\Department.class
+com\wtn\mono\marks\MarksController.class
+com\wtn\mono\course\CourseController.class
+com\wtn\mono\marks\Marks.class
+com\wtn\mono\course\CourseService.class
+com\wtn\mono\student\StudentController.class
+com\wtn\mono\marks\MarksService.class
+com\wtn\mono\student\Student.class
+com\wtn\mono\course\Course.class
+com\wtn\mono\department\DepartmentService.class
+com\wtn\mono\department\DepartmentController.class

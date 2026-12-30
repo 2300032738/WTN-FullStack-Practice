@@ -1,0 +1,7 @@
+com\wtn\studentsvc\StudentApplication.class
+com\wtn\studentsvc\StudentRepository.class
+com\wtn\studentsvc\StudentService.class
+com\wtn\studentsvc\Student.class
+com\wtn\studentsvc\StudentCourseController.class
+com\wtn\studentsvc\CourseClient.class
+com\wtn\studentsvc\StudentController.class
